@@ -1,0 +1,13 @@
+{
+  "rows": 7,
+  "source": "nvidia/OpenCodeReasoning",
+  "revision": "20a1ca19c0d050fe9057fc08339d6b370ec1c67a",
+  "projection": "Matched public question and final answer only; reasoning trace omitted. Surrounding whitespace trimmed.",
+  "packs": [
+    {
+      "file": "opencodereasoning-001.jsonl",
+      "rows": 7,
+      "sha256": "c121202b0c17f83f1c875c9977edc6382d80ce37a5dd3e789885dcdb9eaeb02a"
+    }
+  ]
+}

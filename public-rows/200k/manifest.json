@@ -1,0 +1,48 @@
+{
+  "rows": 256,
+  "source": "Sandflow/sand3d-cad",
+  "revision": "e67fb4cff2dd2ceda037c2511128c053e62ba523",
+  "projection": "Exact public program and attribution only. No renders, local identifiers or local metadata.",
+  "packs": [
+    {
+      "file": "sand3d-cad-001.jsonl",
+      "rows": 32,
+      "sha256": "55871c8ee27fe99b26d301ab96243256ee5e3a62db1c7185ef29aac23ce1b811"
+    },
+    {
+      "file": "sand3d-cad-002.jsonl",
+      "rows": 32,
+      "sha256": "9bb1f3a61b377b03eb54b4b965566cfa65c8967b910ec4076c9677b58ee02d9f"
+    },
+    {
+      "file": "sand3d-cad-003.jsonl",
+      "rows": 32,
+      "sha256": "3d73fef6b0a6dda7f22322fb9f002f7c4f27c67790c3da6de6e226cea065b2e7"
+    },
+    {
+      "file": "sand3d-cad-004.jsonl",
+      "rows": 32,
+      "sha256": "405fe26dd6b244dee9fd60f970784416dbfe02823efebc3bce4eda7970ad64e1"
+    },
+    {
+      "file": "sand3d-cad-005.jsonl",
+      "rows": 32,
+      "sha256": "ea7817ea977dc037d789622b2cb55db527862db585d9d3d0909f4c1abdd05463"
+    },
+    {
+      "file": "sand3d-cad-006.jsonl",
+      "rows": 32,
+      "sha256": "06332c33557fc797e09158e82966f9f248e48acd0e13f0c8a13a838cf5e07a59"
+    },
+    {
+      "file": "sand3d-cad-007.jsonl",
+      "rows": 32,
+      "sha256": "f56a4e4099be458449f71017e271f5c5444c066732df0dc1ebe38d545df50728"
+    },
+    {
+      "file": "sand3d-cad-008.jsonl",
+      "rows": 32,
+      "sha256": "1dd09ffcde7e59741ee8ea87320dc8e075b48b2a791caa116ce419add2a38b76"
+    }
+  ]
+}

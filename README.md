@@ -2,7 +2,7 @@
 
 The active queues are **200,000** and **1,000,000** distinct, non-overlapping row locators from the same live VeriTrainer snapshot. They prioritize coding, UI/design, 3D, and tool use. These are candidate queues, not grades or a claim that task content was deduplicated.
 
-This repository is public. It contains the reviewer rubric and a utility for assigning local shards. The dataset and its row manifests stay on the review computer; cloning this repository does not grant access to them.
+This repository is public. It contains the reviewer rubric, a utility for assigning local shards, and [remote-ready public starter batches](public-rows/README.md). The complete private dataset and its full queue manifests stay on the review computer. Start with the public JSONL files for remote reviews; they are not the full queues.
 
 On a computer that already has authorized access to the local queue manifests:
 
