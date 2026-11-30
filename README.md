@@ -1,6 +1,8 @@
 # VeriTrainer review queues
 
-The active queues are **200,000** and **1,000,000** distinct, non-overlapping row locators from the same live VeriTrainer snapshot. They prioritize coding, UI/design, 3D, and tool use. These are candidate queues, not grades or a claim that task content was deduplicated.
+The earlier local queue manifests described below contain **200,000** and **1,000,000** distinct, non-overlapping row locators from the same live VeriTrainer snapshot. Those selections prioritize coding, UI/design, 3D, and tool use. These are candidate queues, not grades or a claim that task content was deduplicated.
+
+For the current **C6 200k Dot assignment**, use the [public Dot start guide](public-rows/DOT-START.md). The release is a subset, not the full queue. Review modes and counts are listed in the [C6 pack manifest](public-rows/c6-dot-200k/manifest.json). The separate C6 1M Work lane is not part of this release.
 
 This repository is public. It contains the reviewer rubric, a utility for assigning local shards, and [remote-ready public starter batches](public-rows/README.md). The complete private dataset and its full queue manifests stay on the review computer. Start with the public JSONL files for remote reviews; they are not the full queues.
 
