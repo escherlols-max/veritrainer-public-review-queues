@@ -1,0 +1,38 @@
+{
+  "review_kind": "public_reference_pair",
+  "rows": 669,
+  "source": "birdsql/bird23-train-filtered",
+  "revision": "4068469807b255fcfc0816bdd520946fe460d256",
+  "packs": [
+    {
+      "file": "bird-reference-001.jsonl",
+      "rows": 128,
+      "sha256": "60cd82eaede1dae60f93a9f8314f08709590a9d97d6c3c17debb4c678a5e7ef2"
+    },
+    {
+      "file": "bird-reference-002.jsonl",
+      "rows": 128,
+      "sha256": "25b934bcfc12c3439d66717a5f82a25a6e3a8191d4688da1b9f9c273e47ff2c6"
+    },
+    {
+      "file": "bird-reference-003.jsonl",
+      "rows": 128,
+      "sha256": "63aaa4063446d7f89c6fe503c472857b70d0ff0e77d869293918677c29c0360f"
+    },
+    {
+      "file": "bird-reference-004.jsonl",
+      "rows": 128,
+      "sha256": "85cf28a3eb963d6f9c39ca4e49f91aca8e7b297630ddffc70c2a7c19d5e3b33c"
+    },
+    {
+      "file": "bird-reference-005.jsonl",
+      "rows": 128,
+      "sha256": "093ec884ff9f6353c91859077cac99adf72a571d6dc2705a2a54aa2fb2fd8879"
+    },
+    {
+      "file": "bird-reference-006.jsonl",
+      "rows": 29,
+      "sha256": "cd204334c107170d2125c0d8f22744742593aa40db21501adee80f246380e475"
+    }
+  ]
+}
