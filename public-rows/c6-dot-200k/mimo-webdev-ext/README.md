@@ -1,0 +1,3 @@
+# Xiaomi MiMo web-design prompts (extended, prompt only)
+
+1,922 additional web-design prompts projected from **XiaomiMiMo/MiMo-V2.6-RL-oss** (pinned revision e8e81e4945270b6212204bad99de1e598f7fb077), beyond the 171 in the conservative static-design subset (those exact prompts are excluded here, no overlap). Each row is the publisher's **prompt only** — environment, answer, verifier, reward-model and local queue fields omitted; the upstream records provide no answer text. Not the C6 model's answers. Apache-2.0. `public_id` keyed to the frozen queue's content_sha256. Verify checksums, review prompt quality only (flag underspecified/repetitive), keep results private.

@@ -1,0 +1,34 @@
+{
+  "review_kind": "public_task_reference",
+  "rows": 575,
+  "source": "krush420/sovereign-code-audit-sft",
+  "license": "MIT",
+  "revision": null,
+  "packs": [
+    {
+      "file": "sovereign-audit-001.jsonl",
+      "rows": 128,
+      "sha256": "580b54cb7554b440c0a0c44534106084a03cca514bbea55c32651a21835fe951"
+    },
+    {
+      "file": "sovereign-audit-002.jsonl",
+      "rows": 128,
+      "sha256": "16a5e7e14755dde65af42e3dc8d6fdf74cc63542c679cd27744e7726c7281b62"
+    },
+    {
+      "file": "sovereign-audit-003.jsonl",
+      "rows": 128,
+      "sha256": "6220ff9757b7b47296f55493d57d80ef239420a30767e2a9fc8085646b600244"
+    },
+    {
+      "file": "sovereign-audit-004.jsonl",
+      "rows": 128,
+      "sha256": "cee94c9d1f3966e95bd4f97419a0e0d8b79ca3a76aae088a360a39b1d3556a30"
+    },
+    {
+      "file": "sovereign-audit-005.jsonl",
+      "rows": 63,
+      "sha256": "d54584e25955527afb9ac7ec645af22bf93fb6c425c55efd7db09eb73c0d2348"
+    }
+  ]
+}

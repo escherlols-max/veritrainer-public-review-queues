@@ -1,0 +1,3 @@
+# AlienKevin SWE-smith Rust tasks (task + reference patch)
+
+1,115 software-engineering tasks projected from **AlienKevin/SWE-smith-rs-gemini-3-flash** (MIT). Each row is the publisher's **task messages + reference ground-truth diff** — not the C6 model's answers; no local IDs, environment, or model traces. These are agent-trajectory-style tasks on open-source Rust repos. `public_id` keyed to the frozen queue's content_sha256. Verify checksums, review statically: does the task make sense and does the reference patch address it? Flag missing context; do not execute code or apply diffs. Keep results private.

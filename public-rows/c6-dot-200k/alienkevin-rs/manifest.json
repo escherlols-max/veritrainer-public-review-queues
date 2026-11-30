@@ -1,0 +1,54 @@
+{
+  "review_kind": "public_task_reference",
+  "rows": 1115,
+  "source": "AlienKevin/SWE-smith-rs-gemini-3-flash",
+  "license": "MIT",
+  "revision": null,
+  "packs": [
+    {
+      "file": "alienkevin-rs-001.jsonl",
+      "rows": 128,
+      "sha256": "4a4f4788dee39dd9acbd57ac5cd15b16562f6ab4126a7116fc0897b93b19318e"
+    },
+    {
+      "file": "alienkevin-rs-002.jsonl",
+      "rows": 128,
+      "sha256": "5ae6d3b4776478b8461f6f5e809a7e58210b3353c534a38aa8d18187fbb03e8d"
+    },
+    {
+      "file": "alienkevin-rs-003.jsonl",
+      "rows": 128,
+      "sha256": "4bf23e4cbc2afeef4cf0a368b6b9fe21372f9a4dce155b706a7923bee1e42172"
+    },
+    {
+      "file": "alienkevin-rs-004.jsonl",
+      "rows": 128,
+      "sha256": "bae5c0c72d76a66fca336544cf90e76b380e0eba4c031e58be254c41be8d69b5"
+    },
+    {
+      "file": "alienkevin-rs-005.jsonl",
+      "rows": 128,
+      "sha256": "e92acd233fd334e75bb4c7820fdd7416c9f241ec82a39a5160875471759237d2"
+    },
+    {
+      "file": "alienkevin-rs-006.jsonl",
+      "rows": 128,
+      "sha256": "c2032bce8aa71f2c84732c91c41d40176171b68150494c00257a3277d585e3e2"
+    },
+    {
+      "file": "alienkevin-rs-007.jsonl",
+      "rows": 128,
+      "sha256": "9e865c6f58a63fc0fb01fab8096051b0e76927f5c28b4443006f6040327be370"
+    },
+    {
+      "file": "alienkevin-rs-008.jsonl",
+      "rows": 128,
+      "sha256": "8dd556dccd9e2b9dad606d91e5ce3d444ccc4a0a7690b224c36d4a82c1933890"
+    },
+    {
+      "file": "alienkevin-rs-009.jsonl",
+      "rows": 91,
+      "sha256": "4d8bc3cacba00b6e887c91abe5a9a04ee889601b3b74da195a9b83c9cbe0c8c8"
+    }
+  ]
+}

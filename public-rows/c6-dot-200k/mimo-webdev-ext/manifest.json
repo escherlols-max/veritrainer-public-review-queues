@@ -1,0 +1,89 @@
+{
+  "review_kind": "prompt_only",
+  "rows": 1922,
+  "source": "XiaomiMiMo/MiMo-V2.6-RL-oss",
+  "license": "Apache-2.0",
+  "revision": "e8e81e4945270b6212204bad99de1e598f7fb077",
+  "packs": [
+    {
+      "file": "mimo-webdev-ext-001.jsonl",
+      "rows": 128,
+      "sha256": "85c16d51b6ae1774d5cdad7de5fea51f544ed2b4daf9fec7cb4f9572e807ec26"
+    },
+    {
+      "file": "mimo-webdev-ext-002.jsonl",
+      "rows": 128,
+      "sha256": "cb7010fafed67bf32965ab1ed2773ded56a1d8a88da5b98e64e1a696c815211b"
+    },
+    {
+      "file": "mimo-webdev-ext-003.jsonl",
+      "rows": 128,
+      "sha256": "4298435f79efd06fc20dc5f888646c547905dadef2d06e08a1ff781ee026a000"
+    },
+    {
+      "file": "mimo-webdev-ext-004.jsonl",
+      "rows": 128,
+      "sha256": "1e79d0940639f385bc6443b6e511ccf88a365bcc62d520a3d8b1273ea6b4acbd"
+    },
+    {
+      "file": "mimo-webdev-ext-005.jsonl",
+      "rows": 128,
+      "sha256": "da34ddab0e1a3f442cc95138d8029bb7a3d48b16adc6d343b41c0d58c289142e"
+    },
+    {
+      "file": "mimo-webdev-ext-006.jsonl",
+      "rows": 128,
+      "sha256": "a9842b8afbce8f2cd9037b1dec9ed26e2529c5bd3dbc4fcfc17fa38c444629e9"
+    },
+    {
+      "file": "mimo-webdev-ext-007.jsonl",
+      "rows": 128,
+      "sha256": "6eed3ac95744dad61974f9639d981bde442194c22157a0bac78b752df2fb1636"
+    },
+    {
+      "file": "mimo-webdev-ext-008.jsonl",
+      "rows": 128,
+      "sha256": "4a1b07b203da6268429415ce2d3d88068839ea1fde175f76c40ad2165ec1ce67"
+    },
+    {
+      "file": "mimo-webdev-ext-009.jsonl",
+      "rows": 128,
+      "sha256": "cadbeac9d0bc517c33935bae42a65adb8a0e5b22b8ba9d4a77f51993f5ee2465"
+    },
+    {
+      "file": "mimo-webdev-ext-010.jsonl",
+      "rows": 128,
+      "sha256": "6864c711da7ece220dcb8ebf238b7589746e60088375f1c894c9786e8c9997c8"
+    },
+    {
+      "file": "mimo-webdev-ext-011.jsonl",
+      "rows": 128,
+      "sha256": "0097409e79a87fefc556b07687e465df98440b7988bf8e8afffb7852c540c1a9"
+    },
+    {
+      "file": "mimo-webdev-ext-012.jsonl",
+      "rows": 128,
+      "sha256": "e25e453cb90b4004da1a725b3a77437236ca83cc8d4c43fdb507e6207b9662b4"
+    },
+    {
+      "file": "mimo-webdev-ext-013.jsonl",
+      "rows": 128,
+      "sha256": "63f99975d93422297e6bedac6d020be8fcc931f564951d5b6e97e0440b7f7e92"
+    },
+    {
+      "file": "mimo-webdev-ext-014.jsonl",
+      "rows": 128,
+      "sha256": "e341488b6b0072f9a0f55874fbea0f350419bd3d261b5d255d1436ce2e247a74"
+    },
+    {
+      "file": "mimo-webdev-ext-015.jsonl",
+      "rows": 128,
+      "sha256": "a709d16cd7030e52ce5204292a2412bdd895d9d8b1ffb4db68aad7f95266cb54"
+    },
+    {
+      "file": "mimo-webdev-ext-016.jsonl",
+      "rows": 2,
+      "sha256": "126c4434b763826b406a5f183da03d5fa6a2d420451a56f2a24b2e8f925853ad"
+    }
+  ]
+}
