@@ -1,6 +1,6 @@
 {
   "review_kind": "public_reference_pair",
-  "rows": 669,
+  "rows": 842,
   "source": "birdsql/bird23-train-filtered",
   "revision": "4068469807b255fcfc0816bdd520946fe460d256",
   "packs": [
@@ -33,6 +33,16 @@
       "file": "bird-reference-006.jsonl",
       "rows": 29,
       "sha256": "cd204334c107170d2125c0d8f22744742593aa40db21501adee80f246380e475"
+    },
+    {
+      "file": "bird-reference-007.jsonl",
+      "rows": 128,
+      "sha256": "c7882d0087d9b93deb9aa576c7b2d312b7dbe2bcbb47862d7856f1ffe7416724"
+    },
+    {
+      "file": "bird-reference-008.jsonl",
+      "rows": 45,
+      "sha256": "8222dcb677381ab11032609c6dc0673ad24887c4a58f3b0d1e20aa43e26fd719"
     }
   ]
 }
