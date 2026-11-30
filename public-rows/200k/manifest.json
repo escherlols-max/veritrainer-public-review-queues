@@ -1,5 +1,5 @@
 {
-  "rows": 256,
+  "rows": 2437,
   "source": "Sandflow/sand3d-cad",
   "revision": "e67fb4cff2dd2ceda037c2511128c053e62ba523",
   "projection": "Exact public program and attribution only. No renders, local identifiers or local metadata.",
@@ -43,6 +43,96 @@
       "file": "sand3d-cad-008.jsonl",
       "rows": 32,
       "sha256": "1dd09ffcde7e59741ee8ea87320dc8e075b48b2a791caa116ce419add2a38b76"
+    },
+    {
+      "file": "sand3d-cad-009.jsonl",
+      "rows": 128,
+      "sha256": "679b254574b46f8727b388df5ba1585138a809e20349f2139c9d24b3b1c0b7bf"
+    },
+    {
+      "file": "sand3d-cad-010.jsonl",
+      "rows": 128,
+      "sha256": "89814caac5adba1962fd088f3d5bc27800def633ca42d8671e8b86512a26513e"
+    },
+    {
+      "file": "sand3d-cad-011.jsonl",
+      "rows": 128,
+      "sha256": "7f2813e19d0bec7c962d9c4bcb791b9ba9b021ecf9d024bf6e50f225963c7356"
+    },
+    {
+      "file": "sand3d-cad-012.jsonl",
+      "rows": 128,
+      "sha256": "b78f5ad6b9daf222f54b6d4bd5bcf14716f295f65a68b3d520f150e8dac9d848"
+    },
+    {
+      "file": "sand3d-cad-013.jsonl",
+      "rows": 128,
+      "sha256": "cd47b57fe929e5777952648ea6ac36bdcd47e22da501e03185f6f50f1a7953da"
+    },
+    {
+      "file": "sand3d-cad-014.jsonl",
+      "rows": 128,
+      "sha256": "ecbf711c38d707c2f6810b1b6240ac779b91841c7fc2e69635be56d811547dbf"
+    },
+    {
+      "file": "sand3d-cad-015.jsonl",
+      "rows": 128,
+      "sha256": "a7c1a683113ab3f27998e1f79f7b3149004c636f38d212c6a598c84ff56367a2"
+    },
+    {
+      "file": "sand3d-cad-016.jsonl",
+      "rows": 128,
+      "sha256": "96a02fd282f968a05ba6000ec9263ee12366bac788dcec8b5903d2dc5c9ed4a9"
+    },
+    {
+      "file": "sand3d-cad-017.jsonl",
+      "rows": 128,
+      "sha256": "34f5830cf722827f3c77e7f60be655f11dd91a02a6a5e4167f0f3d94ab740027"
+    },
+    {
+      "file": "sand3d-cad-018.jsonl",
+      "rows": 128,
+      "sha256": "a850e251d348788c71c0a28da5075dcd237ca70bfcfddde38aa18814b732f7bc"
+    },
+    {
+      "file": "sand3d-cad-019.jsonl",
+      "rows": 128,
+      "sha256": "be4c7a6247720cc3e7a2b3eb9293f80bd42e111843356be7f8224e6dec24942a"
+    },
+    {
+      "file": "sand3d-cad-020.jsonl",
+      "rows": 128,
+      "sha256": "48f3f32eb6b7aa389378b8a144f4293456aa84766d73032d8a8ff3b94d3ba042"
+    },
+    {
+      "file": "sand3d-cad-021.jsonl",
+      "rows": 128,
+      "sha256": "9f25b6f654ae009a036a8666b844a7411f1d372ea10fc3a01327b8a1e902c773"
+    },
+    {
+      "file": "sand3d-cad-022.jsonl",
+      "rows": 128,
+      "sha256": "11ddd20c2ac64225ff35cf5ed7a91331ebf05541aae8e5ca94bcc53336fafd51"
+    },
+    {
+      "file": "sand3d-cad-023.jsonl",
+      "rows": 128,
+      "sha256": "e31bf4d7caa5dfda82f5a3c4dce2e55235ec88bad073b832186ef385984d7469"
+    },
+    {
+      "file": "sand3d-cad-024.jsonl",
+      "rows": 128,
+      "sha256": "ae348fa93e8104e4c828ea3b3f6807a63de07a453249bce64e122d72fa37285d"
+    },
+    {
+      "file": "sand3d-cad-025.jsonl",
+      "rows": 128,
+      "sha256": "caa7c5934b6b6e6bfe1c6c1b3cd022bade98ae4de6d5f09b3e41788a2db14404"
+    },
+    {
+      "file": "sand3d-cad-026.jsonl",
+      "rows": 5,
+      "sha256": "a1f7b0d477810b2b858aeac55b7a0c357026f093812a5fb8f6f949a4739cb160"
     }
   ]
 }
