@@ -1,0 +1,114 @@
+{
+  "review_kind": "prompt_only",
+  "rows": 2602,
+  "source": "XiaomiMiMo/MiMo-V2.6-RL-oss",
+  "license": "Apache-2.0",
+  "revision": "e8e81e4945270b6212204bad99de1e598f7fb077",
+  "packs": [
+    {
+      "file": "mimo-swe-001.jsonl",
+      "rows": 128,
+      "sha256": "a1415e9676e5d732b3eda231e78318662df7f11690c58759c0fe49ab2957be4f"
+    },
+    {
+      "file": "mimo-swe-002.jsonl",
+      "rows": 128,
+      "sha256": "b4701a1c7be31fd3e24982352778208cee946ffa483b9c1341fe5b8119d004c5"
+    },
+    {
+      "file": "mimo-swe-003.jsonl",
+      "rows": 128,
+      "sha256": "7a4180614b3e93298a7134f1a6f605ed113c14adefb231241c2ec737c3d07e8d"
+    },
+    {
+      "file": "mimo-swe-004.jsonl",
+      "rows": 128,
+      "sha256": "93dded63ed4f345c9424fe31607c85b7c947a66fbcb6ba37c378e45de39d6076"
+    },
+    {
+      "file": "mimo-swe-005.jsonl",
+      "rows": 128,
+      "sha256": "6095f4f5a11da678a4da450c6f55e421042269d7c876cc1e755fd8bddeaae077"
+    },
+    {
+      "file": "mimo-swe-006.jsonl",
+      "rows": 128,
+      "sha256": "14c8ab1ca5dbfd9b38a9e911efc85e2d0dd5fbe8050f79462ee05e46f655a886"
+    },
+    {
+      "file": "mimo-swe-007.jsonl",
+      "rows": 128,
+      "sha256": "bea5f9f6d6d6fd8bb917c7f95565cd4201becb631c6836ab028c09945b27b2ec"
+    },
+    {
+      "file": "mimo-swe-008.jsonl",
+      "rows": 128,
+      "sha256": "374df08b7b43f83cb7707e9ada9e801d76b7b68b4a47feb987bd965d954e09bb"
+    },
+    {
+      "file": "mimo-swe-009.jsonl",
+      "rows": 128,
+      "sha256": "db50ab1f4b88542fd4d791b3919dee50a2f7543337332c5191c04ae4ebfa948f"
+    },
+    {
+      "file": "mimo-swe-010.jsonl",
+      "rows": 128,
+      "sha256": "eccb5f57a9c16ed07e3cdb263c7ba9a04173d30c22738a1d407dc9cada19487b"
+    },
+    {
+      "file": "mimo-swe-011.jsonl",
+      "rows": 128,
+      "sha256": "79b324657f66546d0a0a0cad734bd7ec158135fa1a7629b35dbc1f36ee5b595a"
+    },
+    {
+      "file": "mimo-swe-012.jsonl",
+      "rows": 128,
+      "sha256": "28e18855b62dd9c89b6f640c8e1965e719f1b8a1cace2afa1d120fb5fa0732f2"
+    },
+    {
+      "file": "mimo-swe-013.jsonl",
+      "rows": 128,
+      "sha256": "cccc29078630295260ae34fbd20481629d275c3b383b55b9bcd8f411b1950f16"
+    },
+    {
+      "file": "mimo-swe-014.jsonl",
+      "rows": 128,
+      "sha256": "80b31773b9516702e2ee099592c2555a05fe8129c95734730cfedbebfb540b76"
+    },
+    {
+      "file": "mimo-swe-015.jsonl",
+      "rows": 128,
+      "sha256": "44e53562468a5d73dcbb8270b745e83c5c6d8bd41429c167bd8b4548270ff2ae"
+    },
+    {
+      "file": "mimo-swe-016.jsonl",
+      "rows": 128,
+      "sha256": "581049caf9f8c23a8be537e7feef4ba52fe965d513d14071beae05c1e02c4f02"
+    },
+    {
+      "file": "mimo-swe-017.jsonl",
+      "rows": 128,
+      "sha256": "e9d1f35ce53b1711141276e9b238c139091c450f99e015228971f16c7668d332"
+    },
+    {
+      "file": "mimo-swe-018.jsonl",
+      "rows": 128,
+      "sha256": "6dcfab9ffc8cd8d5f90afbf720748d88dd2e0c422cfcfa63ae20e53b5a38241f"
+    },
+    {
+      "file": "mimo-swe-019.jsonl",
+      "rows": 128,
+      "sha256": "ff60e91e68257a5ef611e218851fb307e295cd15f8ac24e3e49364611c19eb1b"
+    },
+    {
+      "file": "mimo-swe-020.jsonl",
+      "rows": 128,
+      "sha256": "ecc6bd53c9857e92a45b0cba4754a7bcfcc68fbf0b40ead4aa89e81b7a6eb7c0"
+    },
+    {
+      "file": "mimo-swe-021.jsonl",
+      "rows": 42,
+      "sha256": "6a944ba4d9d16c9900090b73ddcb827e8443d865174c3756df0b6871b07ccf1b"
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "review_kind": "public_reference_task",
+  "rows": 24287,
+  "source": "NousResearch/RLVR_Coding_Problems",
+  "license": "Apache-2.0",
+  "revision": null,
+  "packs": [
+    {
+      "file": "rlvr-coding-001.jsonl",
+      "rows": 128,
+      "sha256": "f104aff511d693710d773df762217a00e97fc6fa2a60dca966197049090f08a9"
+    },
+    {
+      "file": "rlvr-coding-002.jsonl",
+      "rows": 128,
+      "sha256": "7db688e06853cbdca082cd47c744957722488eaa487d70f486bafd5e2f9d80e1"
+    },
+    {
+      "file": "rlvr-coding-003.jsonl",
+      "rows": 128,
+      "sha256": "ff804ccfc3b7de270fcf7de441f7e0f549edaa0cd9ddf780115707d67c31177c"
+    },
+    {
+      "file": "rlvr-coding-004.jsonl",
+      "rows": 128,
+      "sha256": "3afe1f94237cc4c3b2133e4c8757c98a240783410558b419e6fb5bd3c66d0bb2"
+    },
+    {
+      "file": "rlvr-coding-005.jsonl",
+      "rows": 128,
+      "sha256": "882d29990e7077ee0219ff64eac2d4b6783caeb64268c9abdd33312acf955e8b"
+    },
+    {
+      "file": "rlvr-coding-006.jsonl",
+      "rows": 128,
+      "sha256": "4a5ea0f08f031ed38c28a1c9f3af9cded93a81e22c1c1516e0bd65c3b9c15844"
+    },
+    {
+      "file": "rlvr-coding-007.jsonl",
+      "rows": 128,
+      "sha256": "9d9baba2b6b2b715cac779bdca8370b2980aecbc7b7be16a08bf07ef8e9e7421"
+    },
+    {
+      "file": "rlvr-coding-008.jsonl",
+      "rows": 128,
+      "sha256": "13d207c7db8e947eb6c34c483f71d519faa84333fc8eb69ebc8001f631c56a1f"
+    },
+    {
+      "file": "rlvr-coding-009.jsonl",
+      "rows": 128,
+      "sha256": "1e3a7cd458b6000c15a6aae1857a3200568de2835bb39c6b3c0b9fd3e616f480"
+    },
+    {
+      "file": "rlvr-coding-010.jsonl",
+      "rows": 128,
+      "sha256": "bdff52f4652c6297c6323e8205a7dd5fc78e633841ccbe43f8f0cb8d351a21dd"
+    },
+    {
+      "file": "rlvr-coding-011.jsonl",
+      "rows": 128,
+      "sha256": "0b75f47dc4441abc70eb66a7e10b60813e3ddaf535eecc877116b373736a1fa2"
+    },
+    {
+      "file": "rlvr-coding-012.jsonl",
+      "rows": 128,
+      "sha256": "86fd8c9c17278827b00e2f570495637a468bdc00c80868ad3ce4bc7670515ff5"
+    },
+    {
+      "file": "rlvr-coding-013.jsonl",
+      "rows": 128,
+      "sha256": "d177ee1af3e37d36266418d4f52bf78d5ff7a3e090a58e7bbfbc347f70a5869f"
+    },
+    {
+      "file": "rlvr-coding-014.jsonl",
+      "rows": 128,
+      "sha256": "f7e77aff62414282b42f5669e32b169d1a8fa56479b1348f143ee8f213b536d8"
+    },
+    {
+      "file": "rlvr-coding-015.jsonl",
+      "rows": 128,
+      "sha256": "fbeae659528e747314e4dc99919b1c9dd871e773f73eb585f1541d0db0ec5660"
+    },
+    {
+      "file": "rlvr-coding-016.jsonl",
+      "rows": 128,
+      "sha256": "3f3369658f08e09675c7f5b09d2df4144d2e7e98e444240772c5534773127038"
+    },
+    {
+      "file": "rlvr-coding-017.jsonl",
+      "rows": 128,
+      "sha256": "80486f0d3219bece6ce7f745daca2d38fc50d8dd8f03100a8bad77f2e5d55212"
+    },
+    {
+      "file": "rlvr-coding-018.jsonl",
+      "rows": 128,
+      "sha256": "c116cad68419bdf2b8f1f951d31cc8309aaec2a8fb18bb8ae179bdd4bb593bb9"
+    },
+    {
+      "file": "rlvr-coding-019.jsonl",
+      "rows": 128,
+      "sha256": "e63dbe17cec4e407ca146cafc355769b5d3c375caeef642da6112ec3bb707945"
+    },
+    {
+      "file": "rlvr-coding-020.jsonl",
+      "rows": 128,
+      "sha256": "5d4b30635a817d1790314d49c294700e261ab9080c0c8881996117a005178f4c"
+    },
+    {
+      "file": "rlvr-coding-021.jsonl",
+      "rows": 128,
+      "sha256": "6a786ab28c1294325af6461ef04f67defc2dd22c962904aef41b909139fbe8e2"
+    },
+    {
+      "file": "rlvr-coding-022.jsonl",
+      "rows": 128,
+      "sha256": "67dc213e52cb10dc062ccae778efd29a011a6c67d4304b693cc699fc0a290d38"
+    },
+    {
+      "file": "rlvr-coding-023.jsonl",
+      "rows": 128,
+      "sha256": "89527e8daebabf03c7df338f89f41af339632bf8c289cb0954087440a6468811"
+    },
+    {
+      "file": "rlvr-coding-024.jsonl",
+      "rows": 128,
+      "sha256": "052b554ff47b6095023b7a8416e010e0b115ebf6f4b716fb69e29f7be2fc840e"
+    },
+    {
+      "file": "rlvr-coding-025.jsonl",
+      "rows": 128,
+      "sha256": "e077514b43f3e463565ecf92564759e10dc59eaa661bd5f1ffa7c9255d33d8bd"
+    },
+    {
+      "file": "rlvr-coding-026.jsonl",
+      "rows": 128,
+      "sha256": "afdbdd46c6b3889cc3230ad1c98652f2c8c0c02c72a0b07d73bd81e9ce421bd1"
+    },
+    {
+      "file": "rlvr-coding-027.jsonl",
+      "rows": 128,
+      "sha256": "69c38e66df9552ef69b71449c2865d6ad5e904fa85f7c21af726c032598231d7"
+    },
+    {
+      "file": "rlvr-coding-028.jsonl",
+      "rows": 128,
+      "sha256": "15b42b8235085692c0f7c402a986e0e20e24447f5b6866b682a25e96dc49c6a9"
+    },
+    {
+      "file": "rlvr-coding-029.jsonl",
+      "rows": 128,
+      "sha256": "c2b5428db5a293bac0cc86d1326effba2dcc42e710504976ab5db6fb709bef16"
+    },
+    {
+      "file": "rlvr-coding-030.jsonl",
+      "rows": 128,
+      "sha256": "d4e355c8b7b02c05059daff50c5238c84b8c326208d8c7d2e5d7b870c1debeb8"
+    },
+    {
+      "file": "rlvr-coding-031.jsonl",
+      "rows": 128,
+      "sha256": "3e181e35e207fd4b8077da233bb1e30d4949ef58f45692083bf92fb7b66dd344"
+    },
+    {
+      "file": "rlvr-coding-032.jsonl",
+      "rows": 128,
+      "sha256": "b5b57584b0d5b5de518db2cc256889b291f77cc53c8fc7e98cb168177ffc2817"
+    },
+    {
+      "file": "rlvr-coding-033.jsonl",
+      "rows": 128,
+      "sha256": "c52fb81afe35fd40f5ecfd6a1c96e04a48d7c9012314a213099c821e7f4d46df"
+    },
+    {
+      "file": "rlvr-coding-034.jsonl",
+      "rows": 128,
+      "sha256": "962dc257682b2f02a1f2fe6628ffe5f103e65755622ae3cbe63bb9bcd9efacd4"
+    },
+    {
+      "file": "rlvr-coding-035.jsonl",
+      "rows": 128,
+      "sha256": "a01534b4e7abee0953237ee8cfd19da5041ae75f153655fa9b1538f1fd3a77fb"
+    },
+    {
+      "file": "rlvr-coding-036.jsonl",
+      "rows": 128,
+      "sha256": "b2de3df8c4d52a3facaa22c6cf73cc7673e96d0624c611ed7589abab4538a99a"
+    },
+    {
+      "file": "rlvr-coding-037.jsonl",
+      "rows": 128,
+      "sha256": "fef21303d8168b1413b017265292b00c5e44385ae4809888311ac0d7dd6e1ef9"
+    },
+    {
+      "file": "rlvr-coding-038.jsonl",
+      "rows": 128,
+      "sha256": "e15f8cd7a589e1e2e85457d449556f96b55131e6197e9ecc79e04ac821d5ab64"
+    },
+    {
+      "file": "rlvr-coding-039.jsonl",
+      "rows": 128,
+      "sha256": "c08e3b6c1bdfdf533592e578354d8d55c7f5d74e5b60d837cfd982bede81a2c3"
+    },
+    {
+      "file": "rlvr-coding-040.jsonl",
+      "rows": 128,
+      "sha256": "2c5684dbaf5967b89d66a13e56e87a448b5f6eb7b06de0cc3da4fcdcb66101ad"
+    },
+    {
+      "file": "rlvr-coding-041.jsonl",
+      "rows": 128,
+      "sha256": "fa6be057c20571d9fced9e40cf055f722cefc67843c7499f12a96e30be700652"
+    },
+    {
+      "file": "rlvr-coding-042.jsonl",
+      "rows": 128,
+      "sha256": "74159d952ebd1749f999445863c8c2b7592419b6bb03bdfd22999c64e9c8152e"
+    },
+    {
+      "file": "rlvr-coding-043.jsonl",
+      "rows": 128,
+      "sha256": "6c83509e27b4d888c754e0113883eb9e45396982888c4ab601c4c2414fc550c4"
+    },
+    {
+      "file": "rlvr-coding-044.jsonl",
+      "rows": 128,
+      "sha256": "e977673d5135b72a0140718b99694d300d1eabf853ef285c348994f5910ed8b5"
+    },
+    {
+      "file": "rlvr-coding-045.jsonl",
+      "rows": 128,
+      "sha256": "b4ce10ab52771ed77f70b0a2fd190d67d27bf8b93f268eff5c3e55be9aec3fb5"
+    },
+    {
+      "file": "rlvr-coding-046.jsonl",
+      "rows": 128,
+      "sha256": "aa1ac98097749850698d2222a90e240b6902ab3f0d548dde640a7e2a28427b5e"
+    },
+    {
+      "file": "rlvr-coding-047.jsonl",
+      "rows": 128,
+      "sha256": "2fea4bf0f0f5b57175fec4593841ce472b0bf1e0cfc8f5fa9f617bb5da557aed"
+    },
+    {
+      "file": "rlvr-coding-048.jsonl",
+      "rows": 128,
+      "sha256": "5f7d72692f8645db9cf78836a910fac4d2e08677d07b778a7d85d567bbaa247b"
+    },
+    {
+      "file": "rlvr-coding-049.jsonl",
+      "rows": 128,
+      "sha256": "0332705fcfd9e59a60919aead5729d258e6731fac2b291a046c84f3c191b4b2e"
+    },
+    {
+      "file": "rlvr-coding-050.jsonl",
+      "rows": 128,
+      "sha256": "f0297fd58e757d60cc06a3ccdfe2d97e21ff8f564d4f6756cb1f07e2a474bb34"
+    },
+    {
+      "file": "rlvr-coding-051.jsonl",
+      "rows": 128,
+      "sha256": "5bf0c748ab89495f11fc608c413fdb69a11d08d92c53c8e7c6351116e78334b2"
+    },
+    {
+      "file": "rlvr-coding-052.jsonl",
+      "rows": 128,
+      "sha256": "f0849e4bcff6b7151ab13e5d55fb6ba89560b548943d92e9a41770541a022229"
+    },
+    {
+      "file": "rlvr-coding-053.jsonl",
+      "rows": 128,
+      "sha256": "d7fb298e485443df36721ccc099568af01a5fb230fca4cee8a1a5b455d9869f8"
+    },
+    {
+      "file": "rlvr-coding-054.jsonl",
+      "rows": 128,
+      "sha256": "0adf237432d7468094ae6a6a8c1143ce736f6fd69c7bafe67db7708cdfdb091b"
+    },
+    {
+      "file": "rlvr-coding-055.jsonl",
+      "rows": 128,
+      "sha256": "f688d87deb4659caf6ecff1c92961b62906925ad20338b270f1fb2416096ec64"
+    },
+    {
+      "file": "rlvr-coding-056.jsonl",
+      "rows": 128,
+      "sha256": "0e71daf6587c43632c0a09f893914e1a33e18bfb8052568d0d80f7443de9a190"
+    },
+    {
+      "file": "rlvr-coding-057.jsonl",
+      "rows": 128,
+      "sha256": "b4b290e1b865506c24dd29d3e1eb415720f1be47d1f2dbc0f29329315f68d309"
+    },
+    {
+      "file": "rlvr-coding-058.jsonl",
+      "rows": 128,
+      "sha256": "877726915f0dc88bf79af822f0205fb25afbc37be1809c26dc25e9204043e798"
+    },
+    {
+      "file": "rlvr-coding-059.jsonl",
+      "rows": 128,
+      "sha256": "2c86e5e2bb209e79e322128b234ba9b07ec2c961db06c2dcaa6291d05ddbba59"
+    },
+    {
+      "file": "rlvr-coding-060.jsonl",
+      "rows": 128,
+      "sha256": "991ded6c11d92e19777cdd8cf8204301981323f509aee0518e9ea389214fa9be"
+    },
+    {
+      "file": "rlvr-coding-061.jsonl",
+      "rows": 128,
+      "sha256": "0fa31817d16624af23c14bc65ab9074064b6b22ec1e18275bdd80c75739eadf0"
+    },
+    {
+      "file": "rlvr-coding-062.jsonl",
+      "rows": 128,
+      "sha256": "2be05f6767dd342c315c39abb76b45601bced4caf413713901b34972ccf323c3"
+    },
+    {
+      "file": "rlvr-coding-063.jsonl",
+      "rows": 128,
+      "sha256": "474fb5186f387588a50403985e5000dda79a0c28c5d8a624d1b95b1f44bfb37b"
+    },
+    {
+      "file": "rlvr-coding-064.jsonl",
+      "rows": 128,
+      "sha256": "c3121ffd255c34fd1f7507c4b4ad7c3da0e0e6287891568c3b59d4d262447f09"
+    },
+    {
+      "file": "rlvr-coding-065.jsonl",
+      "rows": 128,
+      "sha256": "87bd36425f8f82980e841112d39496c5162b3a9d9034d74817d62badc01cb25b"
+    },
+    {
+      "file": "rlvr-coding-066.jsonl",
+      "rows": 128,
+      "sha256": "78d4fc2cbe06a8cae4b13b7230f1e193c99dfc4a1d99603ff0e4b779befdf39b"
+    },
+    {
+      "file": "rlvr-coding-067.jsonl",
+      "rows": 128,
+      "sha256": "a59503d46fe43b8431bb256cb62703f247a4210e2a04539a87e5a4b73e1dcbcb"
+    },
+    {
+      "file": "rlvr-coding-068.jsonl",
+      "rows": 128,
+      "sha256": "6690e78c0af37308de042644b633a39183a9a9479b19bb1fc7a45002b47918b7"
+    },
+    {
+      "file": "rlvr-coding-069.jsonl",
+      "rows": 128,
+      "sha256": "da879572a229779f37118a48f37d3f599364b6c84354c851af1dcc33458ca0fd"
+    },
+    {
+      "file": "rlvr-coding-070.jsonl",
+      "rows": 128,
+      "sha256": "c19a4eb768a02a8ff74a97ea420b18ef1d356cbb5dbacbd7fd1ca5dd084ae239"
+    },
+    {
+      "file": "rlvr-coding-071.jsonl",
+      "rows": 128,
+      "sha256": "a13d0c58b589796a3eb215cc00a3b61be50a3c9efd9c4212adb3f2cadcf8e8eb"
+    },
+    {
+      "file": "rlvr-coding-072.jsonl",
+      "rows": 128,
+      "sha256": "e4ab397129fc31da8335b7ff9b7432f996e74b7a1a3a4861d5b0e003fabb4006"
+    },
+    {
+      "file": "rlvr-coding-073.jsonl",
+      "rows": 128,
+      "sha256": "619c7392a948b330724199ad8e0e1dc18712f0f551e4537d91b7a6cbed88e852"
+    },
+    {
+      "file": "rlvr-coding-074.jsonl",
+      "rows": 128,
+      "sha256": "cd2cee00976dd1e50fb95af55c2d4da981205434f092c0bb1e8f2caa30055604"
+    },
+    {
+      "file": "rlvr-coding-075.jsonl",
+      "rows": 128,
+      "sha256": "8af7bb4d4bc6892dc3c1c17791147f721f9fc34cab598b6ea9f1da170a1a1b00"
+    },
+    {
+      "file": "rlvr-coding-076.jsonl",
+      "rows": 128,
+      "sha256": "fea1817efbcc53b9c29c3cb903ffcb04810d5a5dd384bffd8208df26369a579e"
+    },
+    {
+      "file": "rlvr-coding-077.jsonl",
+      "rows": 128,
+      "sha256": "e8d0eb84a0aad26ef3b09b864718506e5e840921229a0377b900462807e36155"
+    },
+    {
+      "file": "rlvr-coding-078.jsonl",
+      "rows": 128,
+      "sha256": "d002ab3f9a1441aa27c6cd06901e8d03a52915460c71a9121ba94109884ba836"
+    },
+    {
+      "file": "rlvr-coding-079.jsonl",
+      "rows": 128,
+      "sha256": "29c2975e6403054ef96d7dae0d08534c02fcbca5466ab0155bda8a2c7843f511"
+    },
+    {
+      "file": "rlvr-coding-080.jsonl",
+      "rows": 128,
+      "sha256": "de98cbc37dc255566c503fe9bad439614101a19b5470bb26f61829c3fb06d6cd"
+    },
+    {
+      "file": "rlvr-coding-081.jsonl",
+      "rows": 128,
+      "sha256": "a1da0303531d52a27d963fa73a6718cb0be9d8bd784a654a167e414223e0e7d8"
+    },
+    {
+      "file": "rlvr-coding-082.jsonl",
+      "rows": 128,
+      "sha256": "4b0d6403d487574d6cd25179e96d575cc3b13da9d0f9ca3713db868b87befc7c"
+    },
+    {
+      "file": "rlvr-coding-083.jsonl",
+      "rows": 128,
+      "sha256": "013c3681b9e47dbd35515477b42a604c28b1c26edfa915f5da876a773303e1cb"
+    },
+    {
+      "file": "rlvr-coding-084.jsonl",
+      "rows": 128,
+      "sha256": "c563d3d8803794b14ec12683a953c960e76fe054cbc23c4a2ae567da16773eec"
+    },
+    {
+      "file": "rlvr-coding-085.jsonl",
+      "rows": 128,
+      "sha256": "220b7fa7471da0fabd18e35001d3215438e318888001c49c3e40ca803bb87dd2"
+    },
+    {
+      "file": "rlvr-coding-086.jsonl",
+      "rows": 128,
+      "sha256": "43e2e8fd72ac50f0b68bdd1a950df40580fa13b65441be5cffbf41134acc6619"
+    },
+    {
+      "file": "rlvr-coding-087.jsonl",
+      "rows": 128,
+      "sha256": "94f76a02050284df775d7068bf0c6862d604a5af9ea496582e01cae2855b08b9"
+    },
+    {
+      "file": "rlvr-coding-088.jsonl",
+      "rows": 128,
+      "sha256": "27fd33ee39aeb23ce7f1b5fe1fa06736e047f247eb88a7e0c8b8a88fa8b97cac"
+    },
+    {
+      "file": "rlvr-coding-089.jsonl",
+      "rows": 128,
+      "sha256": "4bfa7f191fdd76b9e99013fdea53dee576245ae124788f91426ffac6dbca65f5"
+    },
+    {
+      "file": "rlvr-coding-090.jsonl",
+      "rows": 128,
+      "sha256": "1027b4edb43ac70800b2eefa42c224ceb80d5a35e2354536437bebf393c7bad8"
+    },
+    {
+      "file": "rlvr-coding-091.jsonl",
+      "rows": 128,
+      "sha256": "6118c78ac6279d2045620a84459fbc48f38d4e41b98c61eb854f8d2d3cf7e3d6"
+    },
+    {
+      "file": "rlvr-coding-092.jsonl",
+      "rows": 128,
+      "sha256": "6333d3144c0bbd4931f3ae85e2b2ff8536465448efc36181d009cd743eb16f4e"
+    },
+    {
+      "file": "rlvr-coding-093.jsonl",
+      "rows": 128,
+      "sha256": "2801a604247ed16e74509203d63c5ea96da0eb6d8cb08949a6b6139759901146"
+    },
+    {
+      "file": "rlvr-coding-094.jsonl",
+      "rows": 128,
+      "sha256": "70791ab5ffdd379b12491989945f0d75651c8385a5b080db69bc7725a9326da2"
+    },
+    {
+      "file": "rlvr-coding-095.jsonl",
+      "rows": 128,
+      "sha256": "b425474b56ef23d2d18f19e3a7d256e62baa4a8743f9440c8f116a9b054a04b4"
+    },
+    {
+      "file": "rlvr-coding-096.jsonl",
+      "rows": 128,
+      "sha256": "667bec4a29d2637d6a722e472be733d3144f57b49dd639865c16e33171edccab"
+    },
+    {
+      "file": "rlvr-coding-097.jsonl",
+      "rows": 128,
+      "sha256": "e89c1dfe24c398291cbcf3395d036628ea347c069669ce15b4c3a06c4231c9ba"
+    },
+    {
+      "file": "rlvr-coding-098.jsonl",
+      "rows": 128,
+      "sha256": "358d6a2b98eb830896dedc5015797eaf8f47ed2114e854b32d24d50c4a864a04"
+    },
+    {
+      "file": "rlvr-coding-099.jsonl",
+      "rows": 128,
+      "sha256": "901ee6fa0d09fca39c9be2a28c7e9ddba836d7a7c9efc8a09629d1bc1f7ae051"
+    },
+    {
+      "file": "rlvr-coding-100.jsonl",
+      "rows": 128,
+      "sha256": "ab0e08f60795a80c09c2ced0462d7a62037ca25366c80d3c831e893441766ada"
+    },
+    {
+      "file": "rlvr-coding-101.jsonl",
+      "rows": 128,
+      "sha256": "a0896c340a0e6c4f85be281a0ed3a17931b21cd512524c304714dbe8c0f975cf"
+    },
+    {
+      "file": "rlvr-coding-102.jsonl",
+      "rows": 128,
+      "sha256": "1995cbb61a9b2ebb17d2c423cf512e08725b0c7a13bea3cafc587daac52a4017"
+    },
+    {
+      "file": "rlvr-coding-103.jsonl",
+      "rows": 128,
+      "sha256": "8e761ab78b3138a238ab2bcdfa5a17dafea18503bf6a39644f0ec284ba3d5b01"
+    },
+    {
+      "file": "rlvr-coding-104.jsonl",
+      "rows": 128,
+      "sha256": "6779df6525edaec225d83a8e8923ac32780216cf235bb9d0b97dbb977b26c165"
+    },
+    {
+      "file": "rlvr-coding-105.jsonl",
+      "rows": 128,
+      "sha256": "b93b7d05c05068b40030458ce090b7d1f346e8d1018ba330e55b4e060e8d159d"
+    },
+    {
+      "file": "rlvr-coding-106.jsonl",
+      "rows": 128,
+      "sha256": "79919c1116395131f736f4732ee8818f37e351e8ca7230d26ddc08a6cab0040c"
+    },
+    {
+      "file": "rlvr-coding-107.jsonl",
+      "rows": 128,
+      "sha256": "65fe21f89fbbd0c8487c3ebb7ecf83327e0bf354c084507bc3f5a7cbd78ecf02"
+    },
+    {
+      "file": "rlvr-coding-108.jsonl",
+      "rows": 128,
+      "sha256": "fbf1e835c7dbded694ec351eb188d1815b4c25e48f9573b664bfbbe32599c0eb"
+    },
+    {
+      "file": "rlvr-coding-109.jsonl",
+      "rows": 128,
+      "sha256": "30e5efdb1bab608bea3a882ad6e70003fd05cca9df610f773e3cde50ab4bff87"
+    },
+    {
+      "file": "rlvr-coding-110.jsonl",
+      "rows": 128,
+      "sha256": "955cad0190337b782cd1487e72c8fef8c1c9bb9e621c0ba3dfc8a57b1905cf3e"
+    },
+    {
+      "file": "rlvr-coding-111.jsonl",
+      "rows": 128,
+      "sha256": "dd416f54c7339dbfda07907ede0a6b0d8c9390487e727705c93931eb6beaa709"
+    },
+    {
+      "file": "rlvr-coding-112.jsonl",
+      "rows": 128,
+      "sha256": "35a684a75906e6cd61483def3f818e6072da4930a32affe007791ea12a6c7836"
+    },
+    {
+      "file": "rlvr-coding-113.jsonl",
+      "rows": 128,
+      "sha256": "c0c2a61bd9ecb8509aae67e6bcf529015572888cb318c45428527d5393b84be4"
+    },
+    {
+      "file": "rlvr-coding-114.jsonl",
+      "rows": 128,
+      "sha256": "751a3a82eb32c3e0f44f4ff67a5b2262af03e8a513cc977fa6db9129e96fba41"
+    },
+    {
+      "file": "rlvr-coding-115.jsonl",
+      "rows": 128,
+      "sha256": "159ee4971d5e419370ab0dd9fd344baa8fa081a353ea7d6cb970bc3f7abcd9fb"
+    },
+    {
+      "file": "rlvr-coding-116.jsonl",
+      "rows": 128,
+      "sha256": "3489d2115051ac184149df8cb8b783b396dec6eb977d542dc8bff0ed793fea32"
+    },
+    {
+      "file": "rlvr-coding-117.jsonl",
+      "rows": 128,
+      "sha256": "c0472ec495a5752f8d61b1a4687596c4644a2e0ce5977d7fa121182deca38f1f"
+    },
+    {
+      "file": "rlvr-coding-118.jsonl",
+      "rows": 128,
+      "sha256": "8a74bb0e232c194d38f9c883192dad363a7e7ef72c161c198f42e37023ebb855"
+    },
+    {
+      "file": "rlvr-coding-119.jsonl",
+      "rows": 128,
+      "sha256": "ad42a96ccd9b9d7db5f7aa27e0a4ceaecee50fce240236b9707e3e4873231223"
+    },
+    {
+      "file": "rlvr-coding-120.jsonl",
+      "rows": 128,
+      "sha256": "f54ae6d1873c2e67b0baf6de6e7f01a4cb4d58382cf70a5a46689575a4c1ecea"
+    },
+    {
+      "file": "rlvr-coding-121.jsonl",
+      "rows": 128,
+      "sha256": "f897b1c6730980e290440b07bb9f92223ae2ca0c752521de57e209e5d086c922"
+    },
+    {
+      "file": "rlvr-coding-122.jsonl",
+      "rows": 128,
+      "sha256": "9ab9344f2497733dc2630faf001f43b7cde1fcc98bedbbb9d56c0a89a5ae32fd"
+    },
+    {
+      "file": "rlvr-coding-123.jsonl",
+      "rows": 128,
+      "sha256": "8a920a910ee18f40709abcfe54f6c3bba994385ee758e96bf70c5e225cd04a29"
+    },
+    {
+      "file": "rlvr-coding-124.jsonl",
+      "rows": 128,
+      "sha256": "879afc85b89b283db79155bf5c335fbaf43583ea6a5a1e45d07105f6f3c966aa"
+    },
+    {
+      "file": "rlvr-coding-125.jsonl",
+      "rows": 128,
+      "sha256": "a2852a1bcafd5b4d007cd8f3826543a14b0013eb8800336d105cfb1500eddff9"
+    },
+    {
+      "file": "rlvr-coding-126.jsonl",
+      "rows": 128,
+      "sha256": "e1583c3b694f29cc6ccc73ccacc2301256dc89205e3f87432474a25fef702712"
+    },
+    {
+      "file": "rlvr-coding-127.jsonl",
+      "rows": 128,
+      "sha256": "75e8445a407db9ec6f30c083a62fce704e3bb94fd5c9c8a185ee0954f3932505"
+    },
+    {
+      "file": "rlvr-coding-128.jsonl",
+      "rows": 128,
+      "sha256": "46998c454005198dbf1757de4d773562c84a89b193e6e55f1a855fd887aa99c6"
+    },
+    {
+      "file": "rlvr-coding-129.jsonl",
+      "rows": 128,
+      "sha256": "98fdcaa4d29d0804958a73a78910e4e0cdc13a57f8f089d74622d54f98a7617a"
+    },
+    {
+      "file": "rlvr-coding-130.jsonl",
+      "rows": 128,
+      "sha256": "f2952d007297b2814aebb75c00f3ea52b0220f56a09dfdf31640c93be3486655"
+    },
+    {
+      "file": "rlvr-coding-131.jsonl",
+      "rows": 128,
+      "sha256": "351382569235138e3207cd1e04e3b450ec2bb9cc0cf50c2b3df189fd63248371"
+    },
+    {
+      "file": "rlvr-coding-132.jsonl",
+      "rows": 128,
+      "sha256": "c1828079ad403fee0049f36e797db4726a42e7522d178c3467d4a4ad134f934b"
+    },
+    {
+      "file": "rlvr-coding-133.jsonl",
+      "rows": 128,
+      "sha256": "8b39ef490213f742379ab51990220802aa486b6a539c10aaabde5166bee3d076"
+    },
+    {
+      "file": "rlvr-coding-134.jsonl",
+      "rows": 128,
+      "sha256": "f95c7cf25c550773a258a152869927fce4172f84a9c0125453b6a0d833f90f6e"
+    },
+    {
+      "file": "rlvr-coding-135.jsonl",
+      "rows": 128,
+      "sha256": "b4dec0883faf97b6a0393252ae7df182a30ece65cff175a5f4385be1e39a6faa"
+    },
+    {
+      "file": "rlvr-coding-136.jsonl",
+      "rows": 128,
+      "sha256": "c73fe8392d3c2452d41cf9e73051b345a34348c1264808611844e8dfff62fd36"
+    },
+    {
+      "file": "rlvr-coding-137.jsonl",
+      "rows": 128,
+      "sha256": "a375f8d4c2311078a4b716b1e54822c91d0e05ede5a268b481dff3e28a84bf3c"
+    },
+    {
+      "file": "rlvr-coding-138.jsonl",
+      "rows": 128,
+      "sha256": "0f665d19300c8013b7a8dbd2d4db074fbed3d5afa94c9125b51fe44c2a7d7720"
+    },
+    {
+      "file": "rlvr-coding-139.jsonl",
+      "rows": 128,
+      "sha256": "75d745cfd5043e51a8151f5c43dbef0d8030cc983d967ac829086ed2a2b742a1"
+    },
+    {
+      "file": "rlvr-coding-140.jsonl",
+      "rows": 128,
+      "sha256": "cc57f681bfe460fae239c911dc5500a358db414651b740ae4353fcafa632ed15"
+    },
+    {
+      "file": "rlvr-coding-141.jsonl",
+      "rows": 128,
+      "sha256": "0982cf0b3115ef61bd1ff18cc687a99f7ebf03e7ed07f468d6bf368fb7d02baf"
+    },
+    {
+      "file": "rlvr-coding-142.jsonl",
+      "rows": 128,
+      "sha256": "b9086133eda30dd5ca4c307e4bc527faef3b88c57ecec9e71db7a152c55db630"
+    },
+    {
+      "file": "rlvr-coding-143.jsonl",
+      "rows": 128,
+      "sha256": "862fd003da2a299285613a7c9748bcd80361d9eaf952c469c81a200e93931819"
+    },
+    {
+      "file": "rlvr-coding-144.jsonl",
+      "rows": 128,
+      "sha256": "47cdc088a202dcdac6b0f8837557953665be4d2ddf857cf088e8014082bc561a"
+    },
+    {
+      "file": "rlvr-coding-145.jsonl",
+      "rows": 128,
+      "sha256": "edf81c223e6ddcb322d80ffc3d7299aab2781353c73d6d2bfa68ef4bea8feeb4"
+    },
+    {
+      "file": "rlvr-coding-146.jsonl",
+      "rows": 128,
+      "sha256": "972b86e84a7a9094090534ea1155d199a3426f7f67b3bc0c2d94806793b9a167"
+    },
+    {
+      "file": "rlvr-coding-147.jsonl",
+      "rows": 128,
+      "sha256": "1f7124995bfc2ad85412f3e602d83e9bcde6eba4e23736f37843bc8740cf013d"
+    },
+    {
+      "file": "rlvr-coding-148.jsonl",
+      "rows": 128,
+      "sha256": "81c4cd7a2075ead6262ccbcd3638b92c1fdb9f5df4612a18a56a6ac0678d5d40"
+    },
+    {
+      "file": "rlvr-coding-149.jsonl",
+      "rows": 128,
+      "sha256": "ecb90b2ca03803f9679842550f7164ee0470963cab252c4f2954d12e6fd27b3d"
+    },
+    {
+      "file": "rlvr-coding-150.jsonl",
+      "rows": 128,
+      "sha256": "022abe258287e7c88f5becdece53b0033f133b32a8bfbf77b94cf1aef35711a1"
+    },
+    {
+      "file": "rlvr-coding-151.jsonl",
+      "rows": 128,
+      "sha256": "b91901f2db039d7f05463e5be2eb9fe62618f4c368fc3361333022112dcae845"
+    },
+    {
+      "file": "rlvr-coding-152.jsonl",
+      "rows": 128,
+      "sha256": "76cf282ae7324b5b84c7d61003dfc389515af177a6869c3691e8eeabcabf9282"
+    },
+    {
+      "file": "rlvr-coding-153.jsonl",
+      "rows": 128,
+      "sha256": "762ae03cd6f16333e5f2672e40bbb548b0b1bc9c8d6df171641e8bfd5f822406"
+    },
+    {
+      "file": "rlvr-coding-154.jsonl",
+      "rows": 128,
+      "sha256": "9e0d4cb03787ab13c1cedb97ef2e05542c2fc0008a6438d17918d70ee8246161"
+    },
+    {
+      "file": "rlvr-coding-155.jsonl",
+      "rows": 128,
+      "sha256": "4afbf32e69e2aeebd1487bad1da1427dec1c7a6c2fda85ee1ab645fc05519dac"
+    },
+    {
+      "file": "rlvr-coding-156.jsonl",
+      "rows": 128,
+      "sha256": "26c52d3453ef99e604c51907dadb25acf60e16c5e18922a3e55ba6d631ad52c8"
+    },
+    {
+      "file": "rlvr-coding-157.jsonl",
+      "rows": 128,
+      "sha256": "4349adc6bc8779bf2c71921aba897ca3bc9f78a09fc7c4f0e9e7d76029f317a2"
+    },
+    {
+      "file": "rlvr-coding-158.jsonl",
+      "rows": 128,
+      "sha256": "bb6339a0f1fba96918e55fe67d9018a7a9c58c3cbbfe6a3fa312a9a3d9a10218"
+    },
+    {
+      "file": "rlvr-coding-159.jsonl",
+      "rows": 128,
+      "sha256": "7845e3ede1003703c12e0e966f0c4aa9a0d078d13c9ffc8f57832004d0de32d5"
+    },
+    {
+      "file": "rlvr-coding-160.jsonl",
+      "rows": 128,
+      "sha256": "43c342516e0f668730c228cdd869e9d3643590ade225f6818d7cfd726594b545"
+    },
+    {
+      "file": "rlvr-coding-161.jsonl",
+      "rows": 128,
+      "sha256": "dcbc2ef1351119d852fe69b1efdf119d1a97bbe11b1cc6aab0ddaff59a2a3d2c"
+    },
+    {
+      "file": "rlvr-coding-162.jsonl",
+      "rows": 128,
+      "sha256": "c0dd38824ba4f501f12e98b6a18de49a462bc1a40fa661c86ca8244586ac378a"
+    },
+    {
+      "file": "rlvr-coding-163.jsonl",
+      "rows": 128,
+      "sha256": "55cf7047fbcccfa8df6e775b10e59aa3cb44d891cd7ba3b6ebd610010e886506"
+    },
+    {
+      "file": "rlvr-coding-164.jsonl",
+      "rows": 128,
+      "sha256": "072ab6440c62234253babfce464cec9532a6c6769c848fa7f98edb1b96feecb6"
+    },
+    {
+      "file": "rlvr-coding-165.jsonl",
+      "rows": 128,
+      "sha256": "7fef83e2eca0bae3015f7836db4135808d2f0df3bf03fcb5c9a45997548e1d94"
+    },
+    {
+      "file": "rlvr-coding-166.jsonl",
+      "rows": 128,
+      "sha256": "6ab615387834ba0205a802eb695801659760431da47e5ed8040054b13db694e6"
+    },
+    {
+      "file": "rlvr-coding-167.jsonl",
+      "rows": 128,
+      "sha256": "feeb3b3507f2dd4b693f3637da5a0775cd7f8f55bc1bc82b43b70c5320d83665"
+    },
+    {
+      "file": "rlvr-coding-168.jsonl",
+      "rows": 128,
+      "sha256": "470fcd3eee3f5e4cc9a426afd231071b4f8bd50a8b0f835a87bb60e775e05f58"
+    },
+    {
+      "file": "rlvr-coding-169.jsonl",
+      "rows": 128,
+      "sha256": "50f3f41d7d1eea16f1736059ffd48c0793d480f45603b485e68edf6a111713fd"
+    },
+    {
+      "file": "rlvr-coding-170.jsonl",
+      "rows": 128,
+      "sha256": "757b76ba1576d831ef4dd903ca6381a69d17eee03f814c28adf1dcad95d5eee2"
+    },
+    {
+      "file": "rlvr-coding-171.jsonl",
+      "rows": 128,
+      "sha256": "c0deef97f053f8b943579e114e4877a97c802d8331cdea652eacb4b5850d1403"
+    },
+    {
+      "file": "rlvr-coding-172.jsonl",
+      "rows": 128,
+      "sha256": "807e0f40b552c51bad24fc1342299fbbcfc264ac2de6e6b197742c1a80cfb4f2"
+    },
+    {
+      "file": "rlvr-coding-173.jsonl",
+      "rows": 128,
+      "sha256": "e82e1119f1778ab9064e34581b1eea382590f6e647434ac9be138bf0caecd443"
+    },
+    {
+      "file": "rlvr-coding-174.jsonl",
+      "rows": 128,
+      "sha256": "b3289346171f8a2ad9e4e8d21864e41cb019088fcc6ed41175b2572094eea579"
+    },
+    {
+      "file": "rlvr-coding-175.jsonl",
+      "rows": 128,
+      "sha256": "a6965902e4a295053b41b7d0a3894ba010c584d3c1e801961d4b986185e70db9"
+    },
+    {
+      "file": "rlvr-coding-176.jsonl",
+      "rows": 128,
+      "sha256": "cf506d418ec7c09bbfc8e199dc824a796bbbf05d319ebc46a8f976585682a73b"
+    },
+    {
+      "file": "rlvr-coding-177.jsonl",
+      "rows": 128,
+      "sha256": "d07ce9fd923e76acf55daff24c706319b74f15d722cb4ca447069bc5a1505d54"
+    },
+    {
+      "file": "rlvr-coding-178.jsonl",
+      "rows": 128,
+      "sha256": "a2cfcf911aca8feb8d1487ddc5144dc295e9095f5078efe06d75f19c79748b4f"
+    },
+    {
+      "file": "rlvr-coding-179.jsonl",
+      "rows": 128,
+      "sha256": "ee8c128a5d9345eb7be70e80f66790929abe64774f3b36a5d4a25f91d32b7c7a"
+    },
+    {
+      "file": "rlvr-coding-180.jsonl",
+      "rows": 128,
+      "sha256": "85d9e93bb125feab22367dc0a102a279070af649ce0be6145a58204046869b42"
+    },
+    {
+      "file": "rlvr-coding-181.jsonl",
+      "rows": 128,
+      "sha256": "4f2101908c947bdadf8bbe5d5dab7da06a878d8167b9aca4c9c23c984c7b7a80"
+    },
+    {
+      "file": "rlvr-coding-182.jsonl",
+      "rows": 128,
+      "sha256": "52c27dcfdb62068bfb0194174b440093a54554b641604d3fcdfd44885d5f42c4"
+    },
+    {
+      "file": "rlvr-coding-183.jsonl",
+      "rows": 128,
+      "sha256": "330f6858b794923d7f4bbacb5f5b403b40d8f9009df037c63fbedbba5a455724"
+    },
+    {
+      "file": "rlvr-coding-184.jsonl",
+      "rows": 128,
+      "sha256": "fbe46f3a7f3f60c2c96de99cac895f87798e53e3071f5c9cd2e3c1ba6da45baf"
+    },
+    {
+      "file": "rlvr-coding-185.jsonl",
+      "rows": 128,
+      "sha256": "0c75f5dc8fafae83d0744cd322f2ba94c1fa078a8ec7d16aaf34ccccf677bd76"
+    },
+    {
+      "file": "rlvr-coding-186.jsonl",
+      "rows": 128,
+      "sha256": "c900210ca890ceb2f2c22f590f3faf0bef3db76635483429147d8a071b9433d2"
+    },
+    {
+      "file": "rlvr-coding-187.jsonl",
+      "rows": 128,
+      "sha256": "ee6d3fe1d7f35ea900f27005aa96f9efa90f59150bd4c16de45009ab95642614"
+    },
+    {
+      "file": "rlvr-coding-188.jsonl",
+      "rows": 128,
+      "sha256": "9c7525a76231efc8f0190c7d656d221fbbbd089ffa980bd1072718bebedc4641"
+    },
+    {
+      "file": "rlvr-coding-189.jsonl",
+      "rows": 128,
+      "sha256": "f87dbf89f7ab48320c9bf8bb14a8a8feb60680ccc3561099aa00724735f97cfa"
+    },
+    {
+      "file": "rlvr-coding-190.jsonl",
+      "rows": 95,
+      "sha256": "6b9da09c66a878306e145a3ff170adfe08f87fdad1571ebc6438f170efb552d0"
+    }
+  ]
+}
