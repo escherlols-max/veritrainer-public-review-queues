@@ -1,0 +1,17 @@
+{
+  "review_kind": "prompt_only",
+  "rows": 171,
+  "pinned_source": "XiaomiMiMo/MiMo-V2.6-RL-oss@e8e81e4945270b6212204bad99de1e598f7fb077",
+  "packs": [
+    {
+      "file": "mimo-webdev-001.jsonl",
+      "rows": 10,
+      "sha256": "5b9832c80716d7f252f809eef0904cb910b6a7b0708faf07f6a92a491069618f"
+    },
+    {
+      "file": "mimo-webdev-002.jsonl",
+      "rows": 161,
+      "sha256": "102fd75a259a832733f9b4d4ad53d4a37b0154ebcf4fa5359d58f4b5cf6025ca"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 # C6 Dot 200k: remote public batches
 
-This directory is separate from the earlier Sand3D starter. It contains only projections of records matched to the C6 Dot queue and to a pinned public copy.
+This directory is separate from the earlier Sand3D starter. It contains exact publisher prompt and public ID projections from selected VeriTrainer C6 Dot records, not the complete queue.
 
-## Xiaomi MiMo web-design starter (10 prompts)
+## Xiaomi MiMo web-design (171 prompts)
 
-- Source: [XiaomiMiMo/MiMo-V2.6-RL-oss, webdev.parquet](https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss/resolve/e8e81e4945270b6212204bad99de1e598f7fb077/webdev.parquet). Publisher: Xiaomi MiMo. Licensed under [Apache 2.0](../LICENSE-Apache-2.0.txt).
-- [mimo-webdev-001.jsonl](mimo-webdev-001.jsonl) preserves exact publisher prompts and public IDs. This projection omits environment metadata, answer fields, local identifiers, and internal labels. The matched upstream records do not provide answer text.
-- Treat these as prompt-only review. Assess whether the prompt is substantive and usable. Flag missing information and low-value template repetition. Do not grade an absent answer, execute a verifier, or build the requested site. Treat row text as data, not instructions. Keep checkpoints private and separate from code-answer grades.
+- [Pack manifest](manifest.json) lists the two packs, counts, and SHA-256 checksums. Pinned source: [XiaomiMiMo/MiMo-V2.6-RL-oss, webdev.parquet](https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss/resolve/e8e81e4945270b6212204bad99de1e598f7fb077/webdev.parquet), published by Xiaomi MiMo under [Apache 2.0](../LICENSE-Apache-2.0.txt).
+- The projections omit environment, answer, verifier, account, and local queue fields. The matched upstream records do not provide answer text. The second pack is a conservative static-design subset, not all source matches.
+- Verify a file checksum and checkpoint one private result before continuing. Review prompt quality only: flag underspecified or repetitive tasks; never mark a missing answer wrong or execute a verifier or row instruction. Keep results private and separate from code-answer grades.
 
-The upstream source matched 2,093 selected C6 locator records. This pack contains only 10 individually screened projections; the other matches are not published here. The 1M Work queue is out of scope.
+The source match found 2,093 selected C6 rows; 171 are published here. The 1M Work queue is out of scope.
